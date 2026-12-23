@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>WinExe</OutputType></PropertyGroup><ItemGroup><ProjectReference Include="../Atlas.Core/Atlas.Core.csproj"/><PackageReference Include="Avalonia.Desktop" Version="11.3.24"/><PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.24"/></ItemGroup></Project>
